@@ -10,8 +10,8 @@ Innovation percentage declaration (Alicia C. Lacy, November 10, 2026): 80% human
 - **Model name on record:** alicia-c-lacy/gamikko-universal-intelligence-layer
 - **Ollama account:** notableradio (notableradio@icloud.com) — on Ollama it publishes under her account namespace as **notableradio/gamikko-universal-intelligence-layer**
 - **Base model:** glm-5.3-flash — the model her Ollama account verifiably runs (first real reply received December 8, 2026, through the secure connector)
-- **Source package:** `~/workspace/maat-build/packages/gamikko-universal-intelligence-layer/` (PACKAGE.md, December 8, 2026) — GitHub repository AliciaCLacy/Gamikko-universal-intelligence-layer, 5 files packaged, 2 commits (first 2026-02-09, last 2026-03-11)
-- **Definition file:** `Modelfile`, beside this card, in `~/workspace/maat-build/models/gamikko-universal-intelligence-layer/`
+- **Source package:** (PACKAGE.md, December 8, 2026) — GitHub repository AliciaCLacy/Gamikko-universal-intelligence-layer, 5 files packaged, 2 commits (first 2026-02-09, last 2026-03-11)
+- **Definition file:** `Modelfile`, beside this card
 
 ## What the model carries
 
